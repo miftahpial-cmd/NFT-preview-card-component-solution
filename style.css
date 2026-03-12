@@ -1,0 +1,183 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Primary */
+
+  --blueColor500: hsl(215, 51%, 70%);
+  --cyanColor400: hsl(178, 100%, 50%);
+
+  /* Neutral */
+
+  --blueColor950mainBG: hsl(217, 54%, 11%);
+  --blueColor900cardBG: hsl(216, 50%, 16%);
+  --blueColor800line: hsl(215, 32%, 27%);
+  --whiteColor: hsl(0, 0%, 100%);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: var(--blueColor950mainBG);
+  font-family: "Outfit", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+section {
+  background: var(--blueColor900cardBG);
+  width: 350px;
+  height: 590px;
+  padding: 25px;
+  border-radius: 15px;
+
+}
+
+.image {
+  width: 300px;
+  position: relative;
+  overflow: hidden;
+}
+
+.view {
+  position: absolute;
+  top: -900px;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  transition: 0.8s;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+}
+
+.main_img {
+  width: 300px;
+  height: 300px;
+  display: block;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden;
+}
+
+.image:hover .view {
+  top: 0;
+  background: var(--cyanColor400);
+  border-radius: 8px;
+  opacity: 0.7;
+}
+
+h1 {
+  color: var(--whiteColor);
+  font-size: 20px;
+  margin: 30px auto;
+}
+
+h1:hover {
+  color: var(--cyanColor400);
+}
+
+.main_p {
+  color: var(--blueColor500);
+  font-weight: 300;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.left_side,
+.right_side {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--blueColor500);
+}
+
+.right_side_img {
+  width: 10px;
+  display: inline-block;
+}
+
+.right_side span {
+  color: var(--cyanColor400);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.left_side img {
+  width: 18px;
+  display: inline-block;
+}
+
+.left_side span {
+  color: var(--blueColor500);
+}
+
+
+
+.footer_img {
+  display: inline-block;
+  width: 30px;
+  border: 1px solid var(--whiteColor);
+  border-radius: 50%;
+  position: relative;
+  top: 10px;
+  margin-right: 10px;
+}
+
+footer p {
+  display: inline-block;
+  color: var(--blueColor500);
+  font-size: 14px;
+}
+
+footer span {
+  color: var(--whiteColor);
+}
+
+footer span:hover {
+  color: var(--cyanColor400);
+}
+
+@media screen and (max-width:600px) {
+  section {
+    background: var(--blueColor900cardBG);
+    width: 330px;
+    height: 540px;
+    padding: 25px;
+    border-radius: 15px;
+  }
+
+  .image {
+    width: 280px;
+    height: 280px;
+  }
+
+  .main_img {
+    width: 100%;
+    height: 100%;
+  }
+
+  h1 {
+    margin-bottom: 20px;
+  }
+
+  .main_p {
+    margin-bottom: 20px;
+  }
+}
